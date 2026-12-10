@@ -75,3 +75,7 @@ th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-botto
 th { background: var(--card); }
 tr:last-child td { border-bottom: 0; }
 footer a.chc { font-weight: 600; font-size: 16px; display: inline-block; margin-top: 4px; }
+
+/* Apple's official badge, hosted here so the site loads nothing from other servers (privacy policy §6). */
+.store-badge { display: inline-block; margin-top: 8px; }
+.store-badge img { display: block; height: 50px; width: auto; }
