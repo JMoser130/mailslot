@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://jmoser130.github.io/mailslot/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmoser130.github.io/mailslot/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmoser130.github.io/mailslot/es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmoser130.github.io/mailslot/"/>
+  </url>
+  <url><loc>https://jmoser130.github.io/mailslot/es.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmoser130.github.io/mailslot/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmoser130.github.io/mailslot/es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmoser130.github.io/mailslot/"/>
+  </url>
+  <url><loc>https://jmoser130.github.io/mailslot/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmoser130.github.io/mailslot/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmoser130.github.io/mailslot/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmoser130.github.io/mailslot/support.html"/>
+  </url>
+  <url><loc>https://jmoser130.github.io/mailslot/soporte.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmoser130.github.io/mailslot/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmoser130.github.io/mailslot/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmoser130.github.io/mailslot/support.html"/>
+  </url>
+  <url><loc>https://jmoser130.github.io/mailslot/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmoser130.github.io/mailslot/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmoser130.github.io/mailslot/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmoser130.github.io/mailslot/privacy.html"/>
+  </url>
+  <url><loc>https://jmoser130.github.io/mailslot/privacidad.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmoser130.github.io/mailslot/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmoser130.github.io/mailslot/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmoser130.github.io/mailslot/privacy.html"/>
+  </url>
+</urlset>
