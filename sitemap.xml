@@ -30,4 +30,14 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jmoser130.github.io/mailslot/privacidad.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jmoser130.github.io/mailslot/privacy.html"/>
   </url>
+  <url><loc>https://jmoser130.github.io/mailslot/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmoser130.github.io/mailslot/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmoser130.github.io/mailslot/terminos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmoser130.github.io/mailslot/terms.html"/>
+  </url>
+  <url><loc>https://jmoser130.github.io/mailslot/terminos.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmoser130.github.io/mailslot/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmoser130.github.io/mailslot/terminos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jmoser130.github.io/mailslot/terms.html"/>
+  </url>
 </urlset>
